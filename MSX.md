@@ -15,9 +15,9 @@ For example, load MSX fast-mode files, recovering from damaged files where possi
 * binary (machine code) and ASCII files
 * 1200 and 2400 baud supported in theory, but so far only 2400 baud tested, hence Low maturity not High
 
-### output coverage: low
+### output coverage: experimental
 * binary (machine code)
-* ASCII files, including Basic programs saved as ASCII
+* ASCII files (not yet Basic programs saved as ASCII)
 * currently, tokenised Basic files will be treated as binary and not decoded to ASCII
 * no emulator file output yet
 
