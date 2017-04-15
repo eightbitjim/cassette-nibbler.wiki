@@ -21,7 +21,7 @@ If you specify both platforms then you will receive two copies of each file, the
 * converts tokenised basic to ASCII text
 * binary files output unmodified
 * ASCII files output unmodified (in the "bin" file output), or stripped of non-printable characters (in the "txt" file output)
-* no emulator file format yet supported; emulator file is identical to binary file
+* emulator CAS file output, currently untested in an emulator
 
 ### test data: experimental
 * only one commercial game (for the Dragon 32) currently tested. I need more test files.
