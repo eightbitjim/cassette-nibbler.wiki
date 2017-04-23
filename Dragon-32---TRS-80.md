@@ -14,7 +14,7 @@ If you specify both platforms then you will receive two copies of each file, the
 
 ### input coverage: low
 * ASCII files, including ASCII-encoded Basic (not yet tested-- will increase maturity to "medium" once tested)
-* tokenised ("encrypted") Basic program -- some issues currently with some of my test data where tokens in the file don't seem to match what I'm expecting
+* tokenised Basic program -- some issues currently with some of my test data where tokens in the file don't seem to match what I'm expecting
 * binary data
 
 ### output coverage: low
