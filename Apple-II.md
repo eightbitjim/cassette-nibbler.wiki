@@ -21,7 +21,7 @@ For example, to load Apple only basic files:
 * no emulator file format yet supported; emulator file is identical to binary file
 
 ### test data: experimental
-* only one Applesoft Basic file tested at present. Will cover more files shortly.
+* only one commercial cassette, but it had 50 tokenised Basic programs that decoded successfully.
 
 ### reliability: low
 * not yet enough test data to confirm reliability
