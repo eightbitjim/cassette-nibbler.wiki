@@ -14,7 +14,7 @@ If you specify both platforms then you will receive two copies of each file, the
 
 ### input coverage: low
 * ASCII files, including ASCII-encoded Basic (not yet tested-- will increase maturity to "medium" once tested)
-* tokenised ("encrypted") Basic program
+* tokenised ("encrypted") Basic program -- some issues currently with some of my test data where tokens in the file don't seem to match what I'm expecting
 * binary data
 
 ### output coverage: low
@@ -24,7 +24,8 @@ If you specify both platforms then you will receive two copies of each file, the
 * emulator CAS file output, currently untested in an emulator
 
 ### test data: experimental
-* only one commercial game (for the Dragon 32) currently tested. I need more test files.
+* only one commercial game (for the Dragon 32) currently successfully tested
+* other commercial programs currently being tested, but running into problems decoding tokenised Basic programs. Under investigation.
 * no TRS-80 test data yet
 
 ### reliability: low
