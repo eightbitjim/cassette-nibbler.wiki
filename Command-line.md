@@ -50,13 +50,18 @@ With no options specified, by default all file format decoders are enabled excep
 * `commodore` Commodore 64, 128, VIC20, PET
 * `commodore16+4` Commodore 16, Commodore +4
 * `c64-turbotape` Commodore 64 Turbo Tape loader
-* `bbc` Acorn BBC Micro A, B and Master Series, Acorn Electron
+* `acorn300` Acorn BBC Micro A, B and Master Series, Acorn Electron at 300 baud (slow)
+* `acorn1200` Acorn BBC Micro A, B and Master Series, Acorn Electron at 1200 baud (fast)
 * `zx81` (will not be included by '-platform=any') Sinclair ZX81, 1K and 16K
-* `zx81_alt` (will not be included by '-platform=any') Sinclair ZX81, 1K and 16K alternative decoding method
 * `spectrum` Sinclair ZX Spectrum, all varieties
 * `oric1` Tangerine Computer Systems Oric 1
 * `oricatmos` Tangerine Computer Systems Oric Atmos
-* `amstrad` Amstrad CPC
+* `msx2400` MSX compatible computer 2400 baud
+* `msx1200` MSX compatible computer 1200 baud
+* `trs80` TRS-80 (experimental)
+* `dragon32` Dragon 32 (experimental)
+* `apple2` Apple II computer
+* `amstrad` Amstrad CPC 464
 * `automatic` (will not be included by '-platform=any') Analysis of pulses to automatically determine loading format
 * `c64turboload` (will not be included by '-platform=any') Analysis of pulses to automatically determine loading format, based on the assumption that it is a C64 turbo loader
 
