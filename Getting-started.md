@@ -7,7 +7,7 @@ cassette-nibber is a Java program, so you need to have a recent version of Java 
 
 and see what version of the Java runtime environment you have installed.
 
-To build cassette-nibbler you need to have Maven installed.
+To build cassette-nibbler you need to have Maven installed. If you don't know how to do this, see [[https://maven.apache.org/index.html]].
 
 # download and build
 Clone the cassette-nibbler repository, and navigate to the top level directory with `pom.xml` in it. Build the tool with:
