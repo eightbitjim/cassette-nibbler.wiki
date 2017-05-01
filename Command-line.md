@@ -65,6 +65,8 @@ With no options specified, by default all file format decoders are enabled excep
 * `automatic` (will not be included by '-platform=any') Analysis of pulses to automatically determine loading format
 * `c64turboload` (will not be included by '-platform=any') Analysis of pulses to automatically determine loading format, based on the assumption that it is a C64 turbo loader
 
+`-linein` (experimental) ignores any input files and instead takes continuous input from the default audio input device. This will continue until you interrupt it using Ctrl+C.
+
 `-config=<settings>` provide optional configuration settings to the chosen platform
 
 `-invert` invert the incoming waveform before processing
