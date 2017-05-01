@@ -1,0 +1,1 @@
+_cassette-nibbler is distributed under the GNU General Public License in the hope that is of use to someone_
