@@ -10,6 +10,6 @@ Currently the following formats are supported to different levels of [[maturity]
 * [[Amstrad CPC]]
 * [[Dragon 32 / TRS-80]] (some issues)
 * [[Apple II]]
-* [[Atari 8-bit]]
+* [[Atari 8-bit]] (see important notes about stereo cassettes)
 * (experimental) [[c64 Turbo Loaders|c64 turbo load]]: attempts to extract from a variety of C64 turbo loaders, making some guesses along the way
 * (experimental) [[Automatic decoding|automatic decoding]]: Attempts to automatically identify the encoding scheme and extract raw binary data
