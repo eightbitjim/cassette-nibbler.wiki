@@ -6,7 +6,7 @@ The files saved by the Apple II computer. Support for this format is still work 
 
 For example, to load Apple only basic files:
 
-`java -jar PATHTOJAR -platform=amstrad inputfile.wav`
+`java -jar PATHTOJAR -platform=apple2 inputfile.wav`
 
 # maturity: experimental
 
