@@ -21,6 +21,7 @@ For example, to load Atari only basic files:
 
 ### output coverage: medium
 * converts tokenised Atari basic to ASCII text
+* if binary files does not appear to be a Basic program, will output ASCII rendition of binary file contents
 * binary file contents output as ".bin" file
 * emulator file output as a ".BAS" file whether basic or not. Contents are identical to the binary file.
 
