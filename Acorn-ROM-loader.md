@@ -2,11 +2,12 @@
 The files saved by the BBC Micro and Acorn Electron
 
 # platform details
-* `-platform=acorn` : BBC Micro and Acorn Electron. Fast and slow modes. (Slow mode currently untested)
+* `-platform=acorn1200` : BBC Micro and Acorn Electron normal speed (1200 baud) -- most files are saved in this format
+* `-platform=acorn300` : BBC Micro and Acorn Electron slow speed (300 baud)
 
 For example, load BBC basic files, recovering from damaged files where possible:
 
-`java -jar PATHTOJAR -platform=acorn inputfile.wav`
+`java -jar PATHTOJAR -platform=acorn1200 inputfile.wav`
 
 # maturity: experimental
 
@@ -22,6 +23,7 @@ For example, load BBC basic files, recovering from damaged files where possible:
 ### test data: experimental
 * Cascade Cassette 50 for BBC Micro
 * Elite (some unexpected behaviour, so not completely successful test. Need to investigate)
+* 1200 and 300 baud Basic files generated from my BBC Micro
 
 ### reliability: experimental
 * not enough test data to determine reliability
