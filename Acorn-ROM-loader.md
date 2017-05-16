@@ -13,7 +13,7 @@ For example, load BBC basic files, recovering from damaged files where possible:
 
 ### input coverage: low
 * multi block files containing either Basic programs or machine code programs
-* will increase maturity once I learn whether there were other file formats (e.g. sequential files)
+* will increase maturity once I add other formats, specifically saved variables, and ASCII files
 
 ### output coverage: experimental
 * no emulator output at present. Emulator file is just the same as the binary file
