@@ -18,7 +18,7 @@ For example, load BBC basic files, recovering from damaged files where possible:
 ### output coverage: experimental
 * no emulator output at present. Emulator file is just the same as the binary file
 * binary file output: complete contents of file minus all headers, i.e. the data payloads of each block appended together
-* ASCII file output: attempts to decode the file contents as a BBC Basic program. Some formatting issues still.
+* ASCII file output: attempts to decode the file contents as a BBC Basic program.
 
 ### test data: experimental
 * Cascade Cassette 50 for BBC Micro
