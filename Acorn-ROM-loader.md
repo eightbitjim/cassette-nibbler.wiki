@@ -9,6 +9,33 @@ For example, load BBC basic files, recovering from damaged files where possible:
 
 `java -jar PATHTOJAR -platform=acorn1200 inputfile.wav`
 
+# output format
+Output filename is:
+
+`<filename>.<type>.[<load-address>.<execution-address>.]<hash>.acorn.<extension>`
+
+where
+
+* `<filename>` is the filename from the file, or `EMPTY` if empty
+* `<type>` is the file type from the tape file, deduced from the execution address in the header (see below)
+* `<load-address>` is the load address (decimal) in memory for machine code files. Omitted for all other file types
+* `<execution-address>` is the execution address (decimal) in memory for machine code files. Omitted for all other file types
+* `<hash>` is a hash of the file contents, to differentiate between files of the same name but different content
+* `<extension>` is either an emulator file `PRG`, or the raw binary contents `bin`, or a text rendition `txt`
+
+`<type>` is either:
+
+* `basic`: Basic program
+* `variables`: a Basic variables file, opened using OPENOUT Basic command
+* `bytes`: a machine code program. It is deduced to be machine code if the execution address is not that used for either Basic programs or Basic variables files
+* `unknown`: the file type could not be deduced. You should never see this, as it should default to `bytes`
+
+For example:
+
+`hello.basic.d5ff1245.acorn.txt`: a BBC Basic program called hello, saved as an ASCII rendition of the Basic program listing
+
+`mc.bytes.1234.5678.346b1245.acorn.bin`: a machine code program called mc with a load address of 1234 (decimal) and an execution address of 5678 (decimal)
+
 # maturity: experimental
 
 ### input coverage: low
