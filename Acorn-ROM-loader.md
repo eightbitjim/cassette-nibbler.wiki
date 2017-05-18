@@ -13,6 +13,7 @@ For example, load BBC basic files, recovering from damaged files where possible:
 
 ### input coverage: low
 * multi block files containing either Basic programs or machine code programs
+* 1200 and 300 baud rate supported
 * will increase maturity once I add other formats, specifically saved variables, and ASCII files
 
 ### output coverage: experimental
@@ -20,7 +21,7 @@ For example, load BBC basic files, recovering from damaged files where possible:
 * binary file output: complete contents of file minus all headers, i.e. the data payloads of each block appended together
 * ASCII file output: attempts to decode the file contents as a BBC Basic program.
 
-### test data: experimental
+### test data: low
 * Cascade Cassette 50 for BBC Micro
 * Elite (some unexpected behaviour, so not completely successful test. Need to investigate)
 * 1200 and 300 baud Basic files generated from my BBC Micro
