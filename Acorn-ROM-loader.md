@@ -61,3 +61,7 @@ For example:
 * attempts to recover partially complete files
 * recovery files without a header block
 * tolerates files with incorrect checksums
+
+# reference sources
+1. The BBC Micro Advanced Reference Guide, Bruce Smith, ISBN 0-00-383223-6
+2. The New Advanced User Guide for BBC Master, Compact, B, B+ & Electron, Dickens & Holmes, ISBN 0-947929-05-3
