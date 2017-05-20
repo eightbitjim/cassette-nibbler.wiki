@@ -65,3 +65,5 @@ For example:
 # reference sources
 1. The BBC Micro Advanced Reference Guide, Bruce Smith, ISBN 0-00-383223-6
 2. The New Advanced User Guide for BBC Master, Compact, B, B+ & Electron, Dickens & Holmes, ISBN 0-947929-05-3
+3. The BBC Micro Compendium, Jeremy Ruston, ISBN 0-907563-333 (contains a ROM disassembly)
+
