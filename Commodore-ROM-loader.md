@@ -54,6 +54,8 @@ For example:
 * various C64 commercial cassettes
 * one C16/plus4 game
 * Cascade Cassette 50s for C64 and Vic 20
+* Victape computing magazine, issue 3
+* Various Vic20 games
 
 ### reliability: medium
 * seems to open files pretty reliably, at least with the test data that I have
