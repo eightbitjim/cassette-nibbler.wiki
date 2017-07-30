@@ -85,6 +85,8 @@ With no options specified, by default all file format decoders are enabled excep
 
 `-input=pulses` read a pulse file as input rather than an audio file
 
+`-scrape` any enabled platforms that support byte scraping will create an output file called `scape.platformname.bin` containing any bytes that they recover. This is unstructured data, and will likely has a lot of false positives... so it's best to just enable the platform you want to scrape. Currently the only platforms that support byte scraping are `commodore`, `acorn300` and `acorn1200`.
+
 `-logging=<logging mode>`, the amount of logging to send to stderr. We recommend redirecting stderr to a file for verbose logging. One of:
 
 * `none` no logging (default)
