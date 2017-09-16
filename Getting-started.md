@@ -42,6 +42,9 @@ For a detailed breakdown of the filename for each supported format, see that for
 * File 2 contains the raw binary data from the file. It won't contain any header information or other metadata from the file... just the main content.
 * File 3 is an attempt at rendering the file contents as text. If a Basic program was detected, then this will be a Basic program listing. Otherwise, it might be an approximate ASCII rendering of the file contents. See the format-specific wiki pages for more details.
 
+# important note on filters
+By default, cassette-nibbler will apply a default high and low pass filter to the audio signal. I found that this helped with poor quality cassettes. However, for good quality recordings played back on a decent tape deck, I recommend you use the `-nofilters` option as this seems to work much better if you have decent quality audio.
+
 # some examples
 Display command line arguments:
 
@@ -49,9 +52,9 @@ Display command line arguments:
 
 Extract any files found in any computer format (except excluded platforms, e.g. ZX81) from recording.wav. Output all files to current directory.
 
-`java -jar cassette-nibbler-0.1.jar recording.wav`
+`java -jar cassette-nibbler-0.1.jar recording.wav -nofilters`
 
-Extract any ZX81 files found in either recording1.wav and recording2.wav, and output to the "results" directory, which must already exist:
+Extract any ZX81 files found in either recording1.wav and recording2.wav (with no digital filters applied), and output to the "results" directory, which must already exist:
 
 `java -jar cassette-nibbler-0.1.jar -output-directory=results -platform=zx81 recording1.wav recording2.wav`
 
