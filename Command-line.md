@@ -83,19 +83,19 @@ With no options specified, by default all file format decoders are enabled excep
 
 `-sound-output=<filename>` output sample data after filters to WAV audio file
 
-`-input=pulses` read a pulse file as input rather than an audio file
+`-input=pulses` read a pulse file as input rather than an audio file (pulse files are output if you specify `-logging=parsing`
 
 `-scrape` any enabled platforms that support byte scraping will create an output file called `scape.platformname.bin` containing any bytes that they recover. This is unstructured data, and will likely has a lot of false positives... so it's best to just enable the platform you want to scrape. Currently the only platforms that support byte scraping are `commodore`, `acorn300` and `acorn1200`.
 
-`-logging=<logging mode>`, the amount of logging to send to stderr. We recommend redirecting stderr to a file for verbose logging. One of:
+`-logging=<logging mode>`, the amount of logging to send to a platform specific log file in the chosen output directory. This can significantly slow execution and produce large files. One of:
 
 * `none` no logging (default)
 * `minimal` errors only and major pieces of information
 * `verbose` lots of detail (very long)
-* `parsing` probably the most useful option. Outputs a stream of pulses to standard error channel, which can be edited and then re-parsed using the -input=pulses option. Make sure you choose a single platform with `-platform=` otherwise multiple platforms will overlap their output making it unintelligible. Send the output to a file by redirecting standard error (on UNIX/Mac, use `2>filename`)
+* `parsing` probably the most useful option. Outputs an annotated stream of pulses to the log file, which can be edited and then re-parsed using the `-input=pulses` option
 
 # examples
-Replace `PATHTOJAR` with a path to the jar file that was built, e.g. `target/cassette-nibbler-1.2.jar`
+Replace `PATHTOJAR` with a path to the jar file that was built, e.g. `target/cassette-nibbler-0.2.jar`
 
 Display command line arguments:
 ```
