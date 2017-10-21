@@ -20,22 +20,18 @@ You have already tried to read the faulty audio file and encountered errors. Let
 
 `java -jar target/cassette-nibbler-0.1.jar myprog.wav`
 
-Before we go any further, you need to specify exactly one platform to work with. So, for a ZX Spectrum file in our example, check that you get the same result with:
+Before we go any further, you should specify exactly one platform to work with, to avoid unnecessary log files being generated. So, for a ZX Spectrum file in our example, check that you get the same result with:
 
 `java -jar target/cassette-nibbler-0.1.jar myprog.wav -platform=spectrum`
 
-Now, you can see how the file extraction class attempted to decode the file by specifying `-logging=parsing`. It's important to specify exactly one platform or otherwise you would end up with lots of overlapping data:
+Now, you can see how the file extraction class attempted to decode the file by specifying `-logging=parsing`:
 
 `java -jar target/cassette-nibbler-0.1.jar myprog.wav -platform=spectrum -logging=parsing`
 
-Lots of data probably zoomed past very quickly. Redirect standard error to a file instead. For UNIX/Mac:
-
-`java -jar target/cassette-nibbler-0.1.jar myprog.wav -platform=spectrum -logging=parsing 2>myprog.pulses`
-
-You now have a long text file called `myprog.pulses`, which is what we are going to edit.
+In addition to any extracted files, a log file has been output. There will be one annotated log file per platform that you selected. In this case it is called `log_spectrum.txt`.
 
 ## edit pulses
-Load `myprog.pulses` into a text editor. It will look quite messy, but there is a structure to it:
+Load `log_spectrum.txt` into a text editor. It will look quite messy, but there is a structure to it:
 
 All log messages are in uppercase. These will be ignored when loading the pulse file back into cassette-nibbler, so you can put whatever you like in uppercase.
 
@@ -61,5 +57,5 @@ Having edited the pulse file, re-introduce it into cassette-nibbler and see if y
 
 If the problem still persists, then output another pulse file, and go back to step 2:
 
-`java -jar target/cassette-nibbler-0.1.jar myprog.pulses -input=pulses -platform=spectrum -logging=parsing 2>myprog2.pulses`
+`java -jar target/cassette-nibbler-0.1.jar myprog.pulses -input=pulses -platform=spectrum -logging=parsing`
 
