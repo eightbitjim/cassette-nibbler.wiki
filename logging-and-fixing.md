@@ -53,9 +53,9 @@ You will need to understand something of the format of the cassette files that y
 ## re-load pulses
 Having edited the pulse file, re-introduce it into cassette-nibbler and see if you have fixed the problem:
 
-`java -jar target/cassette-nibbler-0.1.jar myprog.pulses -input=pulses -platform=spectrum`
+`java -jar target/cassette-nibbler-0.2.jar myprog.pulses -input=pulses -platform=spectrum`
 
 If the problem still persists, then output another pulse file, and go back to step 2:
 
-`java -jar target/cassette-nibbler-0.1.jar myprog.pulses -input=pulses -platform=spectrum -logging=parsing`
+`java -jar target/cassette-nibbler-0.2.jar myprog.pulses -input=pulses -platform=spectrum -logging=parsing`
 
