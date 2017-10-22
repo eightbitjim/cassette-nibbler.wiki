@@ -9,7 +9,7 @@ For example, having just built cassette-nibbler v1.0 using Maven, run it with no
 `java -jar PATHTOJAR [options] [input files]`
 
 ## input files
-`[input files]` are audio input files. Each will be processed in turn. If your shell supports wildcards, then multiple files can be specified with a wildcard. e.g.
+`[input files]` are audio input files (unless you specify `input=tap`). Each will be processed in turn. If your shell supports wildcards, then multiple files can be specified with a wildcard. e.g.
 
 `java -jar PATHTOJAR fileone.wav` process one file
 
@@ -84,6 +84,8 @@ With no options specified, by default all file format decoders are enabled excep
 `-sound-output=<filename>` output sample data after filters to WAV audio file
 
 `-input=pulses` read a pulse file as input rather than an audio file (pulse files are output if you specify `-logging=parsing`
+
+`-input=tap` reads Commodore TAP files as input rather than audio files
 
 `-scrape` any enabled platforms that support byte scraping will create an output file called `scape.platformname.bin` containing any bytes that they recover. This is unstructured data, and will likely has a lot of false positives... so it's best to just enable the platform you want to scrape. Currently the only platforms that support byte scraping are `commodore`, `acorn300` and `acorn1200`.
 
