@@ -52,11 +52,11 @@ Display command line arguments:
 
 Extract any files found in any computer format (except excluded platforms, e.g. ZX81) from recording.wav. Output all files to current directory.
 
-`java -jar cassette-nibbler-0.1.jar recording.wav -nofilters`
+`java -jar cassette-nibbler-0.1.jar recording.wav`
 
 Extract any ZX81 files found in either recording1.wav and recording2.wav (with no digital filters applied), and output to the "results" directory, which must already exist:
 
-`java -jar cassette-nibbler-0.1.jar -output-directory=results -platform=zx81 recording1.wav recording2.wav`
+`java -jar cassette-nibbler-0.1.jar -output-directory=results -platform=zx81 -nofilters recording1.wav recording2.wav`
 
 Extract any ZX81 files found in recording.wav. It tries lots of different volume settings (note: this takes a long time):
 
