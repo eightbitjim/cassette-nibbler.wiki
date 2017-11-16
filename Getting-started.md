@@ -65,6 +65,7 @@ Extract any ZX81 files found in recording.wav. It tries lots of different volume
 Other useful options if you are having trouble getting any data out:
 
 `-invert` : inverts the input signal before processing. Sometimes this helps.
+
 `-differentiate` : processes the input signal to represent the difference between two adjacent samples. Sometimes this helps, particularly with the Oric for some reason
 
 # more advanced data recovery
