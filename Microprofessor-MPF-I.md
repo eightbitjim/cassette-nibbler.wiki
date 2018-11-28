@@ -27,4 +27,4 @@ For example:
 ### error recovery: low
 * ignores checksum in the header
 * checks the start and stop bit for each byte frame
-* if the wrong number of pulses are received for either a 0 or a 1, will assume that it was a 0 and continues. This may lead to misaligned bytes, indicated by mismatched start and stop bits. Use `-logging=parsing' to inspect the problem and correct.
+* if the wrong number of pulses are received for either a 0 or a 1, will assume that it was a 0 and continues. This may lead to misaligned bytes, indicated by mismatched start and stop bits. Use `-logging=parsing` to inspect the problem and correct.
