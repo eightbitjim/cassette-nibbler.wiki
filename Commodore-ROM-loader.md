@@ -1,6 +1,8 @@
 # description
 The files saved by Commodore computers using the standard LOAD and SAVE routines, or sequential files (OPEN "xxx", PRINT#1,"hello"). They were saved using a common format, although the Commodore 16 and plus4 used different frequencies.
 
+Note, if you are having problems with this format and seem to have good quality input files, try using the `-invert' option.
+
 # platform details
 * `-platform=c64` : Commodore 64, 128, Vic 20 and PET
 * `-platform=c16` : Commodore 16 and plus4
