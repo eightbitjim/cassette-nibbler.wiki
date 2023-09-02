@@ -17,9 +17,9 @@ Clone the cassette-nibbler repository, and navigate to the top level directory w
 After a while, it should complete and have put a file in the `target` subdirectory called `cassette-nibber-xxx.jar`, where `xxx` is the version number.
 
 # run
-Run cassette-nibber by executing the jar file using java (in this example, the version number is 0.1):
+Run cassette-nibber by executing the jar file using java (in this example, the version number is 0.5):
 
-`java -jar target/cassette-nibbler-0.1.jar`
+`java -jar target/cassette-nibbler-0.5.jar`
 
 If all went well, it should give you a long list of command line options.
 
