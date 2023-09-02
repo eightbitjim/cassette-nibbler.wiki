@@ -1,6 +1,15 @@
 # description
 The files saved by the Amstrad CPC-464, in 2400 baud (currently 1200 baud is not supported). Support for this format is still work in progress.
 
+Initial version had various problems, including:
+
+* Broken BASIC token table
+* Included file section checksums as part of the data, corrupting BASIC decoding
+* Inability to detect the end of a BASIC string literal
+* Spurious colon before ELSE in BASIC listings
+
+An improved version is currently in a branch for testing. BASIC decoding is still incomplete as some tokens are not yet supported. Therefore, this is still a work-in-progress.
+
 # platform details
 * `-platform=amstrad`
 
